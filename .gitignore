@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Private student and transport data
+data/bus_data.json
+data/bus_data.tmp
+
+# Generated CSV files
+exports/*.csv
